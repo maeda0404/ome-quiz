@@ -1,4 +1,4 @@
-1'use strict';
+'use strict';
 (() => {
   const DURATION = 15000;
   const $ = id => document.getElementById(id);
